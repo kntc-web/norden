@@ -1,0 +1,2025 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NORDEN — Команда профессионалов | Ремонт ванных и квартир под ключ в Казани</title>
+<meta name="description" content="NORDEN — команда профессионалов из Казани. Ремонт ванных комнат, санузлов и квартир под ключ. Гарантия до 3 лет по договору. Работаем с 2014 года.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF;
+  --card:#F8FAFC;
+  --raised:#F1F5F9;
+  --border:#E2E8F0;
+  --border-strong:#CBD5E1;
+  --text:#0F172A;
+  --muted:#475569;
+  --accent:#2563EB;
+  --accent-hover:#3B82F6;
+  --accent-soft:rgba(37,99,235,0.08);
+  --accent-glow:rgba(37,99,235,0.35);
+  --shadow:0 1px 3px rgba(15,23,42,.06),0 1px 2px rgba(15,23,42,.04);
+  --shadow-lg:0 12px 36px rgba(15,23,42,.08),0 4px 12px rgba(15,23,42,.04);
+  --radius:14px;
+  --radius-sm:10px;
+  --maxw:1180px;
+  --ease:cubic-bezier(0.22, 1, 0.36, 1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;overflow-x:hidden}
+body{
+  font-family:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  font-size:16px;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4{line-height:1.2;font-weight:800;letter-spacing:-.01em;color:var(--text)}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+img,svg{display:block;max-width:100%}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.section{padding:80px 0}
+.section-head{max-width:720px;margin:0 auto 48px;text-align:center}
+.section-head .eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:12px;display:block}
+.section-head h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:14px}
+.section-head p{color:var(--muted);font-size:17px}
+
+/* ===== Шапка ===== */
+.header{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:rgba(255,255,255,.82);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--border);
+  transition:box-shadow .45s var(--ease), background .45s var(--ease);
+}
+.header.scrolled{box-shadow:0 4px 20px rgba(15,23,42,.06);background:rgba(255,255,255,.92)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;letter-spacing:.06em;color:var(--text);flex-shrink:0}
+.logo-mark{width:34px;height:34px;flex-shrink:0}
+.logo small{display:block;font-size:9.5px;font-weight:600;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-top:-3px}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{
+  padding:9px 14px;border-radius:9px;font-size:14.5px;font-weight:600;color:var(--muted);
+  transition:all .45s var(--ease);white-space:nowrap;
+}
+.nav a:hover{background:var(--card);color:var(--text)}
+.header-cta{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  font-weight:700;font-size:15px;border-radius:11px;padding:12px 22px;
+  transition:all .45s var(--ease);
+  white-space:nowrap;
+}
+.btn:active{transform:translateY(0)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 4px 14px rgba(37,99,235,.25)}
+.btn-primary:hover{background:var(--accent-hover);transform:translateY(-2px);box-shadow:0 10px 28px var(--accent-glow)}
+.btn-amber{background:var(--accent);color:#fff;box-shadow:0 4px 14px rgba(37,99,235,.25)}
+.btn-amber:hover{background:var(--accent-hover);transform:translateY(-2px);box-shadow:0 10px 28px var(--accent-glow)}
+.btn-outline{background:var(--bg);color:var(--text);border:1.5px solid var(--border-strong)}
+.btn-outline:hover{border-color:var(--accent);background:var(--accent-soft);transform:translateY(-2px);box-shadow:0 10px 28px rgba(37,99,235,.18)}
+.btn-lg{padding:15px 28px;font-size:16px;border-radius:13px}
+.btn-block{width:100%}
+.header .btn{padding:10px 18px;font-size:14px}
+.burger{
+  display:none;width:44px;height:44px;border-radius:10px;align-items:center;justify-content:center;
+  background:var(--card);border:1.5px solid var(--border);
+  transition:all .45s var(--ease);
+}
+.burger:hover{border-color:var(--accent)}
+.burger svg{width:22px;height:22px;stroke:var(--text)}
+.mobile-menu{
+  display:none;position:fixed;top:72px;left:0;right:0;bottom:0;z-index:99;
+  background:rgba(255,255,255,.98);backdrop-filter:blur(16px);
+  padding:20px;flex-direction:column;gap:6px;overflow-y:auto;
+  animation:slideDown .35s var(--ease);
+}
+.mobile-menu.open{display:flex}
+.mobile-menu a{
+  padding:16px 18px;border-radius:12px;font-weight:700;font-size:17px;color:var(--text);
+  background:var(--card);border:1px solid var(--border);
+  transition:all .45s var(--ease);
+}
+.mobile-menu a:hover{background:var(--raised);border-color:var(--border-strong)}
+.mobile-menu .btn{margin-top:12px;justify-content:center;padding:16px}
+@keyframes slideDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+
+/* ===== Hero ===== */
+.hero{padding:132px 0 80px;position:relative;overflow:hidden}
+.hero::before{
+  content:'';position:absolute;top:-200px;right:-160px;width:620px;height:620px;border-radius:50%;
+  background:radial-gradient(circle,rgba(37,99,235,.10),transparent 68%);pointer-events:none;
+}
+.hero::after{
+  content:'';position:absolute;bottom:-240px;left:-200px;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(37,99,235,.05),transparent 70%);pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.08fr 0.92fr;gap:48px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;
+  color:var(--text);background:var(--card);border:1px solid var(--border);
+  padding:8px 16px;border-radius:999px;margin-bottom:24px;box-shadow:var(--shadow);
+}
+.hero-eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex-shrink:0;box-shadow:0 0 10px var(--accent)}
+.hero h1{font-size:clamp(30px,4.4vw,50px);margin-bottom:22px;letter-spacing:-.02em}
+.hero h1 .accent{color:var(--accent)}
+.hero-sub{font-size:clamp(16px,1.7vw,19px);color:var(--muted);max-width:640px;margin-bottom:28px;line-height:1.6}
+.trust-badge{
+  display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;
+  background:var(--card);border:1px solid var(--border);border-radius:999px;
+  padding:10px 20px;font-size:14px;font-weight:600;color:var(--muted);
+  margin-bottom:32px;box-shadow:var(--shadow);
+}
+.trust-badge .star{color:var(--accent);font-size:15px}
+.trust-badge .sep{width:4px;height:4px;border-radius:50%;background:var(--border-strong)}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;
+}
+.stat-card{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:22px 24px;box-shadow:var(--shadow);
+  transition:all .45s var(--ease);
+}
+.stat-card:hover{transform:translateY(-3px);border-color:var(--border-strong);box-shadow:var(--shadow-lg)}
+.stat-card .num{font-size:clamp(24px,3vw,32px);font-weight:800;color:var(--text);letter-spacing:-.02em}
+.stat-card .num .accent{color:var(--accent)}
+.stat-card .lbl{font-size:14px;color:var(--muted);font-weight:600;margin-top:4px}
+
+/* ===== Hero-карточка ===== */
+.hero-panel{
+  background:var(--card);border:1px solid var(--border);border-radius:20px;
+  padding:26px;box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+  transition:all .45s var(--ease);
+}
+.hero-panel::before{
+  content:'';position:absolute;inset:0;border-radius:20px;pointer-events:none;
+  background:radial-gradient(120% 80% at 100% 0%,rgba(37,99,235,.10),transparent 60%);
+}
+.hero-panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;position:relative}
+.hero-panel-title{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hero-panel-badge{
+  font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);border:1px solid rgba(37,99,235,.25);
+  padding:5px 10px;border-radius:999px;white-space:nowrap;
+}
+.hero-steps{display:grid;gap:8px;margin-bottom:20px;position:relative}
+.hero-step{
+  display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:11px;
+  border:1px solid var(--border);background:var(--bg);cursor:pointer;
+  transition:all .45s var(--ease);
+  text-align:left;width:100%;
+}
+.hero-step:hover{border-color:var(--border-strong);transform:translateX(2px)}
+.hero-step.active{border-color:var(--accent);background:var(--accent-soft)}
+.hero-step-num{
+  width:26px;height:26px;border-radius:8px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12.5px;font-weight:800;color:var(--muted);
+  background:var(--card);border:1px solid var(--border);
+  transition:all .45s var(--ease);
+}
+.hero-step.active .hero-step-num{background:var(--accent);color:#fff;border-color:var(--accent)}
+.hero-step-label{font-size:14px;font-weight:700;color:var(--text)}
+.hero-step-sub{font-size:12px;color:var(--muted);font-weight:500;margin-top:1px}
+
+.hero-progress{height:6px;border-radius:6px;background:var(--raised);overflow:hidden;margin-bottom:6px;position:relative}
+.hero-progress-bar{height:100%;width:25%;border-radius:6px;background:linear-gradient(90deg,var(--accent),var(--accent-hover));transition:width .6s var(--ease)}
+.hero-progress-labels{display:flex;justify-content:space-between;font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:.04em;margin-bottom:18px}
+
+.hero-checkpoints{display:grid;gap:8px;position:relative}
+.hero-checkpoint{
+  display:flex;align-items:flex-start;gap:10px;font-size:13.5px;color:var(--muted);
+  padding:10px 12px;border-radius:10px;background:var(--bg);border:1px solid var(--border);
+  animation:fadeIn .35s var(--ease);
+  transition:all .45s var(--ease);
+}
+.hero-checkpoint svg{width:16px;height:16px;stroke:var(--accent);stroke-width:2.4;fill:none;flex-shrink:0;margin-top:2px}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+/* ===== Анимация появления ===== */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .75s var(--ease),transform .75s var(--ease)}
+.reveal.in{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:.06s}
+.reveal-delay-2{transition-delay:.12s}
+.reveal-delay-3{transition-delay:.18s}
+.reveal-delay-4{transition-delay:.24s}
+
+/* ===== Принципы ===== */
+.principles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.principle-card{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:28px;box-shadow:var(--shadow);
+  transition:all .45s var(--ease);
+}
+.principle-card:hover{
+  transform:translateY(-4px);
+  box-shadow:var(--shadow-lg),0 0 0 1px rgba(37,99,235,.3),0 10px 40px rgba(37,99,235,.08);
+  border-color:var(--accent);
+  background:var(--bg);
+}
+.principle-icon{
+  width:48px;height:48px;border-radius:12px;background:var(--accent-soft);
+  border:1px solid rgba(37,99,235,.2);
+  display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+  transition:all .45s var(--ease);
+}
+.principle-card:hover .principle-icon{background:var(--accent);border-color:var(--accent)}
+.principle-card:hover .principle-icon svg{stroke:#fff}
+.principle-icon svg{width:24px;height:24px;stroke:var(--accent);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transition:all .45s var(--ease)}
+.principle-card h3{font-size:17.5px;margin-bottom:8px}
+.principle-card p{font-size:14.5px;color:var(--muted);line-height:1.6}
+.benefits-banner{
+  display:flex;align-items:center;gap:16px;margin-top:28px;
+  background:var(--accent-soft);border:1px solid rgba(37,99,235,.25);
+  border-radius:var(--radius);padding:20px 26px;
+  transition:all .45s var(--ease);
+}
+.benefits-banner:hover{border-color:var(--accent);transform:translateY(-2px)}
+.benefits-banner svg{width:26px;height:26px;stroke:var(--accent);fill:none;stroke-width:2;flex-shrink:0}
+.benefits-banner p{font-size:15.5px;font-weight:700;color:var(--text)}
+
+/* ===== Калькулятор ===== */
+.calc-wrap{
+  background:var(--card);border:1px solid var(--border);border-radius:20px;
+  box-shadow:var(--shadow-lg);padding:36px;display:grid;grid-template-columns:1.35fr 1fr;gap:36px;
+  transition:all .45s var(--ease);
+}
+.calc-field{margin-bottom:26px}
+.calc-field:last-child{margin-bottom:0}
+.calc-label{display:block;font-weight:700;font-size:14.5px;margin-bottom:10px;color:var(--text)}
+.calc-label .hint{font-weight:500;color:var(--muted);font-size:13px}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.seg.seg-3{grid-template-columns:repeat(3,1fr)}
+.seg button{
+  padding:11px 8px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);
+  font-size:13.5px;font-weight:600;color:var(--muted);transition:all .45s var(--ease);line-height:1.3;
+}
+.seg button:hover{border-color:var(--border-strong);color:var(--text)}
+.seg button.active{background:var(--accent);color:#fff;border-color:var(--accent);box-shadow:0 4px 16px rgba(37,99,235,.3)}
+.area-row{display:flex;align-items:center;gap:16px}
+.area-row input[type=range]{flex:1;-webkit-appearance:none;appearance:none;height:6px;border-radius:6px;background:var(--raised);outline:none;border:1px solid var(--border)}
+.area-row input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--accent);
+  cursor:pointer;border:3px solid var(--bg);box-shadow:0 0 0 1px var(--accent),0 2px 10px var(--accent-glow);
+  transition:all .45s var(--ease);
+}
+.area-row input[type=range]::-webkit-slider-thumb:hover{transform:scale(1.1)}
+.area-row input[type=range]::-moz-range-thumb{
+  width:22px;height:22px;border-radius:50%;background:var(--accent);cursor:pointer;border:3px solid var(--bg);
+  box-shadow:0 0 0 1px var(--accent),0 2px 10px var(--accent-glow);
+  transition:all .45s var(--ease);
+}
+.area-num{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.area-num input{
+  width:76px;padding:9px 10px;border:1.5px solid var(--border);border-radius:9px;
+  font-family:inherit;font-size:15px;font-weight:700;text-align:center;
+  color:var(--text);background:var(--bg);
+  transition:all .45s var(--ease);
+}
+.area-num input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.area-num span{font-size:14px;color:var(--muted);font-weight:600}
+.check-list{display:grid;gap:9px}
+.check-item{
+  display:flex;align-items:center;gap:11px;padding:11px 14px;border-radius:10px;
+  border:1.5px solid var(--border);cursor:pointer;transition:all .45s var(--ease);background:var(--bg);
+  font-size:14.5px;font-weight:600;color:var(--muted);
+}
+.check-item:hover{border-color:var(--border-strong);color:var(--text)}
+.check-item.checked{border-color:var(--accent);background:var(--accent-soft);color:var(--text)}
+.check-item input{position:absolute;opacity:0;pointer-events:none}
+.check-box{
+  width:20px;height:20px;border-radius:6px;border:1.5px solid var(--border-strong);flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;transition:all .45s var(--ease);background:var(--bg);
+}
+.check-item.checked .check-box,.consent.checked .check-box{background:var(--accent);border-color:var(--accent)}
+.check-box svg{width:12px;height:12px;stroke:#fff;stroke-width:3;fill:none;opacity:0;transition:opacity .35s var(--ease)}
+.check-item.checked .check-box svg,.consent.checked .check-box svg{opacity:1}
+
+.calc-result{
+  background:linear-gradient(160deg,#F8FAFC,#F1F5F9);border:1px solid var(--border);
+  border-radius:18px;padding:30px;color:var(--text);display:flex;flex-direction:column;
+  position:sticky;top:100px;align-self:start;
+  transition:all .45s var(--ease);
+}
+.calc-result .res-label{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.calc-result .res-price{font-size:clamp(28px,3.4vw,38px);font-weight:800;letter-spacing:-.02em;margin-bottom:4px;line-height:1.1}
+.calc-result .res-price .cur{color:var(--accent)}
+.calc-result .res-note{font-size:13px;color:var(--muted);margin-bottom:22px}
+.res-divider{height:1px;background:var(--border);margin:18px 0}
+.res-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}
+.res-row .k{font-size:14px;color:var(--muted);font-weight:500}
+.res-row .v{font-size:15px;font-weight:700;color:var(--text);text-align:right}
+.res-row .v.amber{color:var(--accent)}
+.calc-result .btn{margin-top:auto}
+.res-disclaimer{font-size:12px;color:var(--muted);margin-top:14px;line-height:1.5;text-align:center}
+
+/* ===== Прайс-лист ===== */
+.price-tabs{display:flex;justify-content:center;gap:8px;margin-bottom:28px}
+.price-tabs button{
+  padding:12px 24px;border-radius:11px;font-weight:700;font-size:15px;
+  border:1.5px solid var(--border);background:var(--card);color:var(--muted);transition:all .45s var(--ease);
+}
+.price-tabs button:hover{border-color:var(--border-strong);color:var(--text)}
+.price-tabs button.active{background:var(--accent);color:#fff;border-color:var(--accent);box-shadow:0 4px 16px rgba(37,99,235,.3)}
+.price-card{
+  background:var(--card);border:1px solid var(--border);border-radius:18px;
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:all .45s var(--ease);
+}
+.price-table{width:100%;border-collapse:collapse}
+.price-table th,.price-table td{text-align:left;padding:16px 24px;border-bottom:1px solid var(--border)}
+.price-table tr:last-child td{border-bottom:none}
+.price-table th{
+  font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
+  background:var(--raised);padding-top:14px;padding-bottom:14px;
+}
+.price-table td{font-size:15px;font-weight:600;color:var(--text);transition:background .45s var(--ease)}
+.price-table tbody tr:hover td{background:var(--bg)}
+.price-table td:last-child{text-align:right;color:var(--accent);font-weight:800;white-space:nowrap}
+.price-panel{display:none}
+.price-panel.active{display:block;animation:fadeIn .35s var(--ease)}
+
+/* ===== Отзывы ===== */
+.reviews-rating{
+  display:inline-flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--border);
+  border-radius:999px;padding:10px 22px;margin-bottom:36px;box-shadow:var(--shadow);
+  font-weight:700;color:var(--text);font-size:15.5px;
+}
+.reviews-rating .stars{color:var(--accent);letter-spacing:2px;font-size:16px}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review-card{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:all .45s var(--ease);
+}
+.review-card:hover{
+  transform:translateY(-4px);
+  box-shadow:var(--shadow-lg),0 0 0 1px rgba(37,99,235,.3),0 10px 40px rgba(37,99,235,.08);
+  border-color:var(--accent);background:var(--bg);
+}
+.review-stars{color:var(--accent);letter-spacing:2px;font-size:15px;margin-bottom:14px}
+.review-text{font-size:14.5px;color:var(--muted);line-height:1.65;margin-bottom:20px;flex:1}
+.review-author{display:flex;align-items:center;gap:12px;border-top:1px solid var(--border);padding-top:18px}
+.review-avatar{
+  width:42px;height:42px;border-radius:50%;background:var(--accent);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;flex-shrink:0;
+  transition:all .45s var(--ease);
+}
+.review-card:hover .review-avatar{transform:scale(1.05);box-shadow:0 4px 16px var(--accent-glow)}
+.review-author .name{font-weight:700;font-size:15px;color:var(--text)}
+.review-author .role{font-size:13px;color:var(--muted)}
+.reviews-more{text-align:center;margin-top:36px}
+
+/* ===== Форма ===== */
+.form-section{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.form-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
+.form-info h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:16px}
+.form-info p{color:var(--muted);font-size:16.5px;margin-bottom:24px;line-height:1.6}
+.form-contact-list{display:grid;gap:14px;margin-top:28px}
+.form-contact-item{display:flex;align-items:center;gap:13px;font-size:15px;font-weight:600;color:var(--text)}
+.form-contact-item svg{width:20px;height:20px;stroke:var(--accent);fill:none;stroke-width:2;flex-shrink:0}
+.form-card{
+  background:var(--bg);border:1px solid var(--border);border-radius:18px;padding:32px;
+  box-shadow:var(--shadow);
+  transition:all .45s var(--ease);
+}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;font-size:14px;margin-bottom:8px;color:var(--text)}
+.field label .req{color:var(--accent)}
+.field input[type=text],.field input[type=tel]{
+  width:100%;padding:13px 16px;border:1.5px solid var(--border);border-radius:11px;
+  font-family:inherit;font-size:15.5px;color:var(--text);background:var(--card);
+  transition:all .45s var(--ease);
+}
+.field input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.field input::placeholder{color:#94A3B8}
+
+/* Плашки выбора помещения 2x2 */
+.room-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.room-pill{
+  display:flex;align-items:center;gap:10px;padding:13px 14px;border-radius:11px;
+  border:1.5px solid var(--border);background:var(--card);cursor:pointer;transition:all .45s var(--ease);
+  font-size:14px;font-weight:600;color:var(--muted);
+  text-align:left;
+}
+.room-pill:hover{border-color:var(--border-strong);color:var(--text)}
+.room-pill input{position:absolute;opacity:0;pointer-events:none}
+.room-dot{
+  width:18px;height:18px;border-radius:50%;border:1.5px solid var(--border-strong);flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;transition:all .45s var(--ease);background:var(--bg);
+}
+.room-dot::after{content:'';width:8px;height:8px;border-radius:50%;background:var(--accent);opacity:0;transition:opacity .35s var(--ease)}
+.room-pill.checked{border-color:var(--accent);background:var(--accent-soft);color:var(--text)}
+.room-pill.checked .room-dot{border-color:var(--accent)}
+.room-pill.checked .room-dot::after{opacity:1}
+.room-pill span:last-child{line-height:1.3}
+
+.radio-group{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.radio-pill{
+  display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:11px;
+  border:1.5px solid var(--border);background:var(--card);cursor:pointer;transition:all .45s var(--ease);
+  font-size:14.5px;font-weight:600;color:var(--muted);
+}
+.radio-pill:hover{border-color:var(--border-strong);color:var(--text)}
+.radio-pill input{position:absolute;opacity:0;pointer-events:none}
+.radio-dot{
+  width:18px;height:18px;border-radius:50%;border:1.5px solid var(--border-strong);flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;transition:all .45s var(--ease);background:var(--bg);
+}
+.radio-dot::after{content:'';width:8px;height:8px;border-radius:50%;background:var(--accent);opacity:0;transition:opacity .35s var(--ease)}
+.radio-pill.checked{border-color:var(--accent);background:var(--accent-soft);color:var(--text)}
+.radio-pill.checked .radio-dot{border-color:var(--accent)}
+.radio-pill.checked .radio-dot::after{opacity:1}
+.consent{
+  display:flex;align-items:flex-start;gap:11px;margin:22px 0 20px;cursor:pointer;
+  font-size:13.5px;color:var(--muted);line-height:1.55;
+}
+.consent input{position:absolute;opacity:0;pointer-events:none}
+.consent .check-box{margin-top:1px;background:var(--bg);border-color:var(--border-strong)}
+.consent a{color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.consent a:hover{color:var(--accent-hover)}
+.form-submit{width:100%;padding:15px;font-size:16px;border-radius:12px}
+.form-submit:disabled{opacity:.4;cursor:not-allowed;box-shadow:none;transform:none}
+
+/* Блок статуса внутри карточки формы */
+.form-status{
+  display:none;
+  animation:statusIn .55s var(--ease);
+}
+.form-status.show{display:block}
+@keyframes statusIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.form-status .ok-icon{
+  width:56px;height:56px;border-radius:50%;background:var(--accent-soft);border:1px solid rgba(37,99,235,.3);
+  display:flex;align-items:center;justify-content:center;margin-bottom:16px;
+}
+.form-status .ok-icon svg{width:28px;height:28px;stroke:var(--accent);stroke-width:2.5;fill:none}
+.form-status h3{font-size:19px;margin-bottom:8px}
+.form-status .status-sub{font-size:14.5px;color:var(--muted);line-height:1.6;margin-bottom:18px}
+.status-summary{
+  background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:16px 18px;margin-bottom:18px;
+  display:grid;gap:8px;
+}
+.status-summary .row{display:flex;justify-content:space-between;gap:12px;font-size:14px}
+.status-summary .row .k{color:var(--muted);font-weight:500}
+.status-summary .row .v{color:var(--text);font-weight:700;text-align:right;word-break:break-word}
+.status-actions{display:flex;flex-direction:column;gap:10px}
+.btn-whatsapp{
+  background:var(--accent);color:#fff;padding:14px 20px;border-radius:11px;font-weight:700;font-size:14.5px;
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  transition:all .45s var(--ease);box-shadow:0 4px 14px rgba(37,99,235,.25);
+  text-align:center;
+}
+.btn-whatsapp:hover{background:var(--accent-hover);transform:translateY(-2px);box-shadow:0 10px 28px var(--accent-glow)}
+.btn-whatsapp svg{width:18px;height:18px;fill:currentColor;flex-shrink:0}
+.btn-reset{
+  background:var(--bg);color:var(--muted);border:1.5px solid var(--border-strong);
+  padding:13px 20px;border-radius:11px;font-weight:700;font-size:14.5px;
+  transition:all .45s var(--ease);text-align:center;
+}
+.btn-reset:hover{border-color:var(--accent);color:var(--text);transform:translateY(-2px)}
+
+/* ===== Футер ===== */
+.footer{background:var(--card);color:var(--muted);padding:52px 0 32px;border-top:1px solid var(--border);overflow:hidden}
+.footer-top{display:flex;justify-content:space-between;align-items:flex-start;gap:32px;flex-wrap:wrap;margin-bottom:36px}
+.footer .logo{color:var(--text)}
+.footer .logo small{color:var(--muted)}
+.footer-tagline{font-size:14.5px;color:var(--muted);max-width:340px;line-height:1.6;margin-top:14px}
+.footer-cols{display:flex;gap:56px;flex-wrap:wrap;max-width:100%}
+.footer-col{min-width:0}
+.footer-col h4{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.footer-col a,.footer-col p{display:block;font-size:14.5px;color:var(--muted);margin-bottom:9px;line-height:1.5;word-break:break-word}
+.footer-col a:hover{color:var(--text)}
+.footer-bottom{
+  border-top:1px solid var(--border);padding-top:24px;display:flex;
+  justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);
+}
+
+/* ===== Модалки ===== */
+.modal-overlay{
+  position:fixed;inset:0;z-index:200;background:rgba(15,23,42,.5);
+  backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px;
+  overflow-y:auto;
+}
+.modal-overlay.open{display:flex;animation:fadeIn .3s var(--ease)}
+.modal{
+  background:var(--bg);border:1px solid var(--border-strong);border-radius:20px;max-width:520px;width:100%;
+  box-shadow:0 25px 60px rgba(15,23,42,.25);padding:32px;position:relative;
+  max-height:90vh;overflow-y:auto;animation:modalIn .35s var(--ease);
+}
+.modal.modal-wide{max-width:680px}
+@keyframes modalIn{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.modal-close{
+  position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:10px;
+  display:flex;align-items:center;justify-content:center;background:var(--card);transition:all .45s var(--ease);
+}
+.modal-close:hover{background:var(--accent-soft)}
+.modal-close svg{width:18px;height:18px;stroke:var(--text);stroke-width:2.5;fill:none}
+.modal h3{font-size:21px;margin-bottom:8px;padding-right:40px}
+.modal .modal-sub{font-size:14.5px;color:var(--muted);margin-bottom:22px;line-height:1.55}
+.policy-text{font-size:14.5px;color:var(--muted);line-height:1.7}
+.policy-text h4{font-size:15.5px;margin:18px 0 6px;color:var(--text)}
+.policy-text p{margin-bottom:8px}
+.policy-text ul{margin:6px 0 10px 20px}
+.policy-text li{margin-bottom:4px}
+
+/* ===== Уведомление ===== */
+.toast{
+  position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(120%);
+  z-index:300;background:var(--text);color:#fff;padding:16px 26px;border-radius:14px;
+  border:1px solid rgba(37,99,235,.4);
+  box-shadow:0 16px 40px rgba(15,23,42,.3),0 0 30px rgba(37,99,235,.12);font-size:14.5px;font-weight:600;
+  display:flex;align-items:center;gap:12px;max-width:min(520px,calc(100vw - 32px));
+  transition:transform .45s var(--ease);text-align:left;
+}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.toast svg{width:20px;height:20px;stroke:#4ADE80;stroke-width:2.5;fill:none;flex-shrink:0}
+
+/* ===== Адаптивность ===== */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .hero-panel{max-width:640px;margin:0 auto;width:100%}
+  .calc-wrap{grid-template-columns:1fr}
+  .calc-result{position:static}
+  .form-wrap{grid-template-columns:1fr;gap:36px}
+  .principles-grid{grid-template-columns:repeat(2,1fr)}
+  .reviews-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .nav{display:none}
+  .header-cta .btn{display:none}
+  .burger{display:flex}
+  .section{padding:60px 0}
+  .hero{padding:116px 0 60px}
+  .hero-stats{grid-template-columns:1fr;gap:12px}
+  .stat-card{display:flex;align-items:center;gap:16px;padding:18px 22px}
+  .stat-card .num{margin-bottom:0}
+  .stat-card .lbl{margin-top:0}
+  .seg{grid-template-columns:repeat(2,1fr)}
+  .seg.seg-3{grid-template-columns:1fr}
+  .principles-grid{grid-template-columns:1fr}
+  .reviews-grid{grid-template-columns:1fr}
+  .price-table th,.price-table td{padding:13px 16px;font-size:14px}
+  .price-table th{font-size:11.5px}
+  .footer-cols{gap:32px}
+}
+@media(max-width:560px){
+  .container{padding:0 16px}
+  .section{padding:48px 0}
+  .hero{padding:100px 0 48px}
+  .hero-actions{flex-direction:column}
+  .hero-actions .btn{width:100%}
+  .trust-badge{font-size:12.5px;padding:9px 14px;gap:7px}
+  .calc-wrap{padding:22px 18px;border-radius:16px}
+  .calc-result{padding:24px 20px}
+  .hero-panel{padding:20px 18px}
+  .price-tabs{flex-direction:column}
+  .price-tabs button{width:100%}
+  .form-card{padding:22px 18px}
+  .radio-group{grid-template-columns:1fr}
+  .room-grid{grid-template-columns:1fr}
+  .benefits-banner{flex-direction:column;text-align:center;padding:18px}
+  .modal{padding:24px 20px;border-radius:16px}
+  .footer{padding:40px 0 28px}
+  .footer-top{flex-direction:column;gap:24px}
+  .footer-bottom{flex-direction:column;text-align:center;gap:8px}
+  .status-summary .row{flex-direction:column;gap:2px}
+  .status-summary .row .v{text-align:left}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== ШАПКА ===== -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="NORDEN — на главную">
+      <svg class="logo-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect width="40" height="40" rx="10" fill="#F8FAFC"/>
+        <rect x="0.5" y="0.5" width="39" height="39" rx="9.5" stroke="#E2E8F0"/>
+        <path d="M11 27V13l9 9V13l9 9V13" stroke="#2563EB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="29" cy="27" r="2.4" fill="#2563EB"/>
+      </svg>
+      <span>NORDEN<small>Команда профессионалов</small></span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#principles">Принципы и гарантии</a>
+      <a href="#calculator">Калькулятор сметы</a>
+      <a href="#price">Прайс-лист</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="header-cta">
+      <button class="btn btn-primary" data-open-modal="callback">Бесплатный замер</button>
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Мобильное меню -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#principles">Принципы и гарантии</a>
+  <a href="#calculator">Калькулятор сметы</a>
+  <a href="#price">Прайс-лист</a>
+  <a href="#reviews">Отзывы</a>
+  <a href="#contacts">Контакты</a>
+  <button class="btn btn-amber" data-open-modal="callback">Бесплатный замер</button>
+</div>
+
+<main id="top">
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="hero-eyebrow"><span class="dot"></span> Казань • Работаем с 2014 года • Выезд по всему городу</div>
+        <h1>Ремонт ванных комнат, санузлов и квартир под ключ в Казани с <span class="accent">гарантией до 3 лет</span> по договору</h1>
+        <p class="hero-sub">Постоянная команда из 3 профильных мастеров (опыт 21, 15 и 12 лет). Работаем напрямую без посредников, помогаем выгодно закупить материалы без потери качества, сдаём объект по акту.</p>
+        <div class="trust-badge">
+          <span>Рейтинг <span class="star">5.0 ★</span> на Авито</span>
+          <span class="sep"></span>
+          <span>Реквизиты компании проверены</span>
+          <span class="sep"></span>
+          <span>На площадке с 2016 года</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#calculator" class="btn btn-amber btn-lg">Рассчитать смету онлайн</a>
+          <button class="btn btn-outline btn-lg" data-open-modal="callback">Вызвать мастера на замер</button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <div class="num"><span class="accent">21</span> год</div>
+            <div class="lbl">Опыт старшего мастера</div>
+          </div>
+          <div class="stat-card">
+            <div class="num"><span class="accent">3</span> года</div>
+            <div class="lbl">Гарантия по договору</div>
+          </div>
+          <div class="stat-card">
+            <div class="num"><span class="accent">5.0</span> ★</div>
+            <div class="lbl">16 отзывов на Авито</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-panel" aria-label="Стандарт контроля объекта NORDEN">
+        <div class="hero-panel-head">
+          <div class="hero-panel-title">Стандарт контроля объекта</div>
+          <div class="hero-panel-badge">NORDEN</div>
+        </div>
+
+        <div class="hero-steps" id="heroSteps">
+          <button type="button" class="hero-step active" data-step="0">
+            <span class="hero-step-num">1</span>
+            <span>
+              <span class="hero-step-label">Замер и смета</span>
+              <span class="hero-step-sub">Выезд, замер, фиксация цены</span>
+            </span>
+          </button>
+          <button type="button" class="hero-step" data-step="1">
+            <span class="hero-step-num">2</span>
+            <span>
+              <span class="hero-step-label">Черновые работы</span>
+              <span class="hero-step-sub">Демонтаж, разводка, стяжка</span>
+            </span>
+          </button>
+          <button type="button" class="hero-step" data-step="2">
+            <span class="hero-step-num">3</span>
+            <span>
+              <span class="hero-step-label">Плитка и чистовая</span>
+              <span class="hero-step-sub">Плитка, шпаклёвка, покраска</span>
+            </span>
+          </button>
+          <button type="button" class="hero-step" data-step="3">
+            <span class="hero-step-num">4</span>
+            <span>
+              <span class="hero-step-label">Сдача по акту</span>
+              <span class="hero-step-sub">Приёмка, гарантия до 3 лет</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="hero-progress" aria-hidden="true">
+          <div class="hero-progress-bar" id="heroProgressBar" style="width:25%"></div>
+        </div>
+        <div class="hero-progress-labels">
+          <span>Этап 1</span>
+          <span>Этап 2</span>
+          <span>Этап 3</span>
+          <span>Этап 4</span>
+        </div>
+
+        <div class="hero-checkpoints" id="heroCheckpoints"></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРИНЦИПЫ ===== -->
+<section class="section" id="principles">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Наши принципы и гарантии</span>
+      <h2>Работаем так, как хотели бы, чтобы работали у нас</h2>
+      <p>Каждый пункт закреплён в договоре. Никаких «сюрпризов» в процессе и в финальной смете.</p>
+    </div>
+
+    <div class="principles-grid">
+      <div class="principle-card reveal reveal-delay-1">
+        <div class="principle-icon">
+          <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg>
+        </div>
+        <h3>Никаких скрытых платежей</h3>
+        <p>Подробная смета обсуждается и фиксируется до старта работ. Стоимость не меняется в процессе без вашего письменного согласия.</p>
+      </div>
+
+      <div class="principle-card reveal reveal-delay-2">
+        <div class="principle-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/><path d="M8 15h4"/></svg>
+        </div>
+        <h3>Поэтапная оплата</h3>
+        <p>Платите только за фактически выполненный и принятый этап. Мы не берём предоплату за весь объём работ.</p>
+      </div>
+
+      <div class="principle-card reveal reveal-delay-3">
+        <div class="principle-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M7 5l1.5-2h7L17 5"/></svg>
+        </div>
+        <h3>Еженедельный фотоотчёт</h3>
+        <p>Каждую неделю присылаем фото и видео хода работ — удобно контролировать качество, даже если вы не в городе.</p>
+      </div>
+
+      <div class="principle-card reveal reveal-delay-1">
+        <div class="principle-icon">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h10"/><path d="M18 15l2 2-2 2"/></svg>
+        </div>
+        <h3>Чистота и порядок</h3>
+        <p>Вывозим строительный мусор по мере накопления. Проживание на объекте не требуется — работаем аккуратно и автономно.</p>
+      </div>
+
+      <div class="principle-card reveal reveal-delay-2">
+        <div class="principle-icon">
+          <svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8l-5-5z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg>
+        </div>
+        <h3>Официальный договор и гарантия</h3>
+        <p>Заключаем договор, подписываем акт и расписку. Гарантия на работы — до 3 лет. Все обязательства фиксируются документально.</p>
+      </div>
+
+      <div class="principle-card reveal reveal-delay-3">
+        <div class="principle-icon">
+          <svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.3 2.3-2.5-2.5 2.3-2.3z"/><path d="M17 3l4 4"/></svg>
+        </div>
+        <h3>Спектр работ</h3>
+        <p>От косметического обновления и плитки в ванной до капитального ремонта с согласованием перепланировки. Берёмся за задачи любой сложности.</p>
+      </div>
+    </div>
+
+    <div class="benefits-banner reveal reveal-delay-2">
+      <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg>
+      <p>Скидка 10% пенсионерам, многодетным семьям и участникам СВО</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== КАЛЬКУЛЯТОР ===== -->
+<section class="section" id="calculator" style="background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Интерактивный калькулятор</span>
+      <h2>Рассчитайте примерную стоимость ремонта</h2>
+      <p>Выберите параметры — калькулятор мгновенно покажет ориентировочную стоимость и сроки. Точную смету зафиксируем после бесплатного замера.</p>
+    </div>
+
+    <div class="calc-wrap reveal">
+      <div class="calc-controls">
+        <div class="calc-field">
+          <label class="calc-label">Объект ремонта</label>
+          <div class="seg" id="segObject">
+            <button type="button" data-value="bathroom">Ванная комната</button>
+            <button type="button" data-value="toilet">Туалет</button>
+            <button type="button" data-value="combined" class="active">Совмещённый санузел</button>
+            <button type="button" data-value="apartment">Квартира под ключ</button>
+          </div>
+        </div>
+
+        <div class="calc-field">
+          <label class="calc-label">Тип жилья</label>
+          <div class="seg" id="segHousing" style="grid-template-columns:1fr 1fr">
+            <button type="button" data-value="new" class="active">Новостройка</button>
+            <button type="button" data-value="secondary">Вторичка (с демонтажем)</button>
+          </div>
+        </div>
+
+        <div class="calc-field">
+          <label class="calc-label">Площадь по полу <span class="hint" id="areaHint">(от 4 до 15 м²)</span></label>
+          <div class="area-row">
+            <input type="range" id="areaRange" min="4" max="15" value="6" step="0.5">
+            <div class="area-num">
+              <input type="number" id="areaInput" min="4" max="15" value="6" step="0.5" aria-label="Площадь в квадратных метрах">
+              <span>м²</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-field">
+          <label class="calc-label">Формат ремонта</label>
+          <div class="seg seg-3" id="segFormat">
+            <button type="button" data-value="cosmetic">Косметический</button>
+            <button type="button" data-value="capital" class="active">Капитальный под ключ</button>
+            <button type="button" data-value="design">По дизайн-проекту</button>
+          </div>
+        </div>
+
+        <div class="calc-field">
+          <label class="calc-label">Дополнительные опции</label>
+          <div class="check-list" id="optionsList">
+            <label class="check-item">
+              <input type="checkbox" value="pipes">
+              <span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
+              Разводка сантехники и труб
+            </label>
+            <label class="check-item">
+              <input type="checkbox" value="warmfloor">
+              <span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
+              Монтаж электрического тёплого пола
+            </label>
+            <label class="check-item">
+              <input type="checkbox" value="selfleveling">
+              <span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
+              Устройство наливного пола
+            </label>
+            <label class="check-item">
+              <input type="checkbox" value="materials">
+              <span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
+              Помощь с закупкой и доставкой материалов
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-result">
+        <div class="res-label">Примерная стоимость</div>
+        <div class="res-price" id="resPrice">от 200 000 <span class="cur">₽</span></div>
+        <div class="res-note">Итоговая цена зависит от состояния объекта и материалов</div>
+
+        <div class="res-divider"></div>
+
+        <div class="res-row">
+          <span class="k">Объект</span>
+          <span class="v" id="resObject">Совмещённый санузел</span>
+        </div>
+        <div class="res-row">
+          <span class="k">Площадь</span>
+          <span class="v" id="resArea">6 м²</span>
+        </div>
+        <div class="res-row">
+          <span class="k">Формат</span>
+          <span class="v" id="resFormat">Капитальный под ключ</span>
+        </div>
+        <div class="res-row">
+          <span class="k">Примерный срок</span>
+          <span class="v amber" id="resDuration">от 15 дней</span>
+        </div>
+
+        <button class="btn btn-amber btn-lg btn-block" id="calcSubmit" style="margin-top:22px">Зафиксировать расчёт и вызвать на замер</button>
+        <div class="res-disclaimer">Расчёт является предварительным и не является публичной офертой</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРАЙС-ЛИСТ ===== -->
+<section class="section" id="price">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Прайс-лист</span>
+      <h2>Прозрачные цены на основные работы</h2>
+      <p>Цены указаны «от» и зависят от объёма, состояния объекта и выбранных материалов. Точная стоимость — после бесплатного замера.</p>
+    </div>
+
+    <div class="price-tabs reveal" id="priceTabs">
+      <button type="button" class="active" data-tab="turnkey">Под ключ</button>
+      <button type="button" data-tab="separate">Отдельные виды работ</button>
+    </div>
+
+    <div class="price-card reveal reveal-delay-1">
+      <div class="price-panel active" id="panel-turnkey">
+        <table class="price-table">
+          <thead>
+            <tr><th>Услуга</th><th style="text-align:right">Стоимость</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Косметическое обновление ванной или туалета</td><td>от 30 000 ₽</td></tr>
+            <tr><td>Ремонт ванной комнаты под ключ</td><td>от 120 000 ₽</td></tr>
+            <tr><td>Комплексный совмещённый санузел под ключ</td><td>от 200 000 ₽</td></tr>
+            <tr><td>Ремонт квартиры под ключ</td><td>от 6 000 ₽ / м²</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="price-panel" id="panel-separate">
+        <table class="price-table">
+          <thead>
+            <tr><th>Вид работ</th><th style="text-align:right">Стоимость</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Монтаж электрических тёплых полов</td><td>от 1 500 ₽ / м²</td></tr>
+            <tr><td>Оштукатуривание стен</td><td>от 1 000 ₽ / м²</td></tr>
+            <tr><td>Устройство наливных полов</td><td>от 725 ₽ / м²</td></tr>
+            <tr><td>Стяжка пола</td><td>от 500 ₽ / м²</td></tr>
+            <tr><td>Снятие старой краски</td><td>от 500 ₽ / м²</td></tr>
+            <tr><td>Укладка ламината</td><td>от 495 ₽ / м²</td></tr>
+            <tr><td>Шпатлевание стен</td><td>от 300 ₽ / м²</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ОТЗЫВЫ ===== -->
+<section class="section" id="reviews" style="background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Отзывы реальных клиентов</span>
+      <h2>Что говорят наши заказчики</h2>
+      <p>Все отзывы — от реальных клиентов, оставивших оценки на Авито. Рейтинг 5.0 ★ на основе 16 оценок.</p>
+    </div>
+
+    <div style="text-align:center" class="reveal">
+      <div class="reviews-rating">
+        <span class="stars">★★★★★</span>
+        <span>5.0 из 5 — все 16 оценок на высший балл</span>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card reveal reveal-delay-1">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«По укладке плитки и цене договорились сразу на месте, без недосказанности. Встреча прошла комфортно, а саму работу выполнили ровно и красиво. Ремонт ванной под ключ — результатом очень довольна».</p>
+        <div class="review-author">
+          <div class="review-avatar">С</div>
+          <div>
+            <div class="name">Светлана</div>
+            <div class="role">Ремонт ванной под ключ</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal reveal-delay-2">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Хочу поблагодарить команду за качественно выполненный дизайнерский ремонт и профессиональный подход. Работали без посредников, всё чётко и по делу. Рекомендую».</p>
+        <div class="review-author">
+          <div class="review-avatar">Н</div>
+          <div>
+            <div class="name">Нияз</div>
+            <div class="role">Ремонт квартиры без посредников</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal reveal-delay-3">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Мастера быстро приехали, чётко замерили, сразу посчитали итоговую стоимость и аккуратно уложили плитку. Ремонт под ключ прошёл спокойно, без нервов. Очень довольна результатом».</p>
+        <div class="review-author">
+          <div class="review-avatar">Э</div>
+          <div>
+            <div class="name">Элина</div>
+            <div class="role">Ремонт под ключ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews-more reveal reveal-delay-2">
+      <a href="https://www.avito.ru/user/3b22a4108dcbf5eda5ebdb45b98e7cd3/profile?id=2413125249&iid=2413125249&page_from=from_item_messenger&src=messenger" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
+        Читать все 16 отзывов на Авито (5.0 ★)
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ФОРМА ЗАЯВКИ ===== -->
+<section class="section form-section" id="contacts">
+  <div class="container">
+    <div class="form-wrap">
+      <div class="form-info reveal">
+        <span class="eyebrow" style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:12px">Бесплатный замер</span>
+        <h2>Вызовите мастера на замер — это бесплатно</h2>
+        <p>Приедем в удобное время, оценим объём работ, поможем с выбором материалов и зафиксируем смету. Никаких обязательств — вы просто получаете точный расчёт.</p>
+
+        <div class="form-contact-list">
+          <div class="form-contact-item">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            г. Казань, ул. Баумана (выезд по всему городу)
+          </div>
+          <div class="form-contact-item">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            График работы: Пн–Сб с 10:00 до 20:00
+          </div>
+          <div class="form-contact-item">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Заявка передаётся руководителю команды Эмилю
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card reveal reveal-delay-1" id="inlineFormCard">
+        <form id="leadFormInline" novalidate>
+          <div class="field">
+            <label for="inlineName">Ваше имя <span class="req">*</span></label>
+            <input type="text" id="inlineName" name="name" placeholder="Например, Анна" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="inlinePhone">Телефон <span class="req">*</span></label>
+            <input type="tel" id="inlinePhone" name="phone" placeholder="+7 (___) ___-__-__" required autocomplete="tel" inputmode="tel">
+          </div>
+          <div class="field">
+            <label>Предпочтительный способ связи</label>
+            <div class="radio-group">
+              <label class="radio-pill checked">
+                <input type="radio" name="contactMethod" value="Мессенджер" checked>
+                <span class="radio-dot"></span>Мессенджер
+              </label>
+              <label class="radio-pill">
+                <input type="radio" name="contactMethod" value="Звонок">
+                <span class="radio-dot"></span>Звонок
+              </label>
+            </div>
+          </div>
+          <div class="field">
+            <label>Тип помещения</label>
+            <div class="room-grid" id="inlineRoomGrid">
+              <label class="room-pill checked">
+                <input type="radio" name="roomType" value="Санузел под ключ" checked>
+                <span class="room-dot"></span>
+                <span>Санузел под ключ</span>
+              </label>
+              <label class="room-pill">
+                <input type="radio" name="roomType" value="Ванная комната">
+                <span class="room-dot"></span>
+                <span>Ванная комната</span>
+              </label>
+              <label class="room-pill">
+                <input type="radio" name="roomType" value="Туалет">
+                <span class="room-dot"></span>
+                <span>Туалет</span>
+              </label>
+              <label class="room-pill">
+                <input type="radio" name="roomType" value="Квартира под ключ">
+                <span class="room-dot"></span>
+                <span>Квартира под ключ</span>
+              </label>
+            </div>
+          </div>
+
+          <label class="consent" id="inlineConsentLabel">
+            <input type="checkbox" id="inlineConsent" name="consent">
+            <span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <span>Я даю согласие на обработку персональных данных в соответствии с Федеральным законом № 152-ФЗ от 27.07.2006 г. и принимаю <a href="#" data-open-modal="policy">Политику обработки персональных данных</a>.</span>
+          </label>
+
+          <button type="submit" class="btn btn-amber form-submit" id="inlineSubmit" disabled>Отправить заявку</button>
+        </form>
+
+        <div class="form-status" id="inlineStatus">
+          <div class="ok-icon">
+            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3>Заявка сформирована для руководителя команды Эмиля</h3>
+          <p class="status-sub">Мы свяжемся с вами выбранным способом в ближайшее время. Можно продублировать заявку напрямую в WhatsApp.</p>
+          <div class="status-summary" id="inlineSummary"></div>
+          <div class="status-actions">
+            <a href="#" id="inlineWaBtn" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Отправить заявку в WhatsApp Эмилю
+            </a>
+            <button type="button" class="btn-reset" id="inlineReset">Заполнить форму заново</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== ФУТЕР ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="logo" style="color:#0F172A">
+          <svg class="logo-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect width="40" height="40" rx="10" fill="#F8FAFC"/>
+            <rect x="0.5" y="0.5" width="39" height="39" rx="9.5" stroke="#E2E8F0"/>
+            <path d="M11 27V13l9 9V13l9 9V13" stroke="#2563EB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="29" cy="27" r="2.4" fill="#2563EB"/>
+          </svg>
+          <span>NORDEN<small>Команда профессионалов</small></span>
+        </div>
+        <p class="footer-tagline">Ремонт ванных комнат, санузлов и квартир под ключ в Казани. Работаем напрямую, без посредников, с гарантией до 3 лет по договору.</p>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <a href="#principles">Принципы и гарантии</a>
+          <a href="#calculator">Калькулятор сметы</a>
+          <a href="#price">Прайс-лист</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#contacts">Контакты</a>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <p>г. Казань, ул. Баумана</p>
+          <p>Выезд по всему городу</p>
+          <p>Пн–Сб с 10:00 до 20:00</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>NORDEN — Команда профессионалов • г. Казань, ул. Баумана (выезд по всему городу) • График работы: Пн–Сб с 10:00 до 20:00</span>
+      <span>© 2014–2026 NORDEN — Команда профессионалов</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== МОДАЛКА: ЗАЯВКА ===== -->
+<div class="modal-overlay" id="modalCallback" role="dialog" aria-modal="true" aria-labelledby="modalCallbackTitle">
+  <div class="modal">
+    <button class="modal-close" data-close-modal aria-label="Закрыть">
+      <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <h3 id="modalCallbackTitle">Вызвать мастера на бесплатный замер</h3>
+    <p class="modal-sub">Заполните форму — руководитель команды Эмиль свяжется с вами, уточнит детали и согласует удобное время выезда.</p>
+
+    <div id="modalFormWrap">
+      <form id="leadFormModal" novalidate>
+        <div class="field">
+          <label for="modalName">Ваше имя <span class="req">*</span></label>
+          <input type="text" id="modalName" name="name" placeholder="Например, Анна" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="modalPhone">Телефон <span class="req">*</span></label>
+          <input type="tel" id="modalPhone" name="phone" placeholder="+7 (___) ___-__-__" required autocomplete="tel" inputmode="tel">
+        </div>
+        <div class="field">
+          <label>Предпочтительный способ связи</label>
+          <div class="radio-group">
+            <label class="radio-pill checked">
+              <input type="radio" name="contactMethod" value="Мессенджер" checked>
+              <span class="radio-dot"></span>Мессенджер
+            </label>
+            <label class="radio-pill">
+              <input type="radio" name="contactMethod" value="Звонок">
+              <span class="radio-dot"></span>Звонок
+            </label>
+          </div>
+        </div>
+        <div class="field">
+          <label>Тип помещения</label>
+          <div class="room-grid" id="modalRoomGrid">
+            <label class="room-pill checked">
+              <input type="radio" name="roomType" value="Санузел под ключ" checked>
+              <span class="room-dot"></span>
+              <span>Санузел под ключ</span>
+            </label>
+            <label class="room-pill">
+              <input type="radio" name="roomType" value="Ванная комната">
+              <span class="room-dot"></span>
+              <span>Ванная комната</span>
+            </label>
+            <label class="room-pill">
+              <input type="radio" name="roomType" value="Туалет">
+              <span class="room-dot"></span>
+              <span>Туалет</span>
+            </label>
+            <label class="room-pill">
+              <input type="radio" name="roomType" value="Квартира под ключ">
+              <span class="room-dot"></span>
+              <span>Квартира под ключ</span>
+            </label>
+          </div>
+        </div>
+
+        <label class="consent" id="modalConsentLabel">
+          <input type="checkbox" id="modalConsent" name="consent">
+          <span class="check-box"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span>Я даю согласие на обработку персональных данных в соответствии с Федеральным законом № 152-ФЗ от 27.07.2006 г. и принимаю <a href="#" data-open-modal="policy">Политику обработки персональных данных</a>.</span>
+        </label>
+
+        <button type="submit" class="btn btn-amber form-submit" id="modalSubmit" disabled>Отправить заявку</button>
+      </form>
+    </div>
+
+    <div class="form-status" id="modalStatus">
+      <div class="ok-icon">
+        <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h3>Заявка сформирована для руководителя команды Эмиля</h3>
+      <p class="status-sub">Мы свяжемся с вами выбранным способом в ближайшее время. Можно продублировать заявку напрямую в WhatsApp.</p>
+      <div class="status-summary" id="modalSummary"></div>
+      <div class="status-actions">
+        <a href="#" id="modalWaBtn" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Отправить заявку в WhatsApp Эмилю
+        </a>
+        <button type="button" class="btn-reset" id="modalReset">Заполнить форму заново</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== МОДАЛКА: ПОЛИТИКА ===== -->
+<div class="modal-overlay" id="modalPolicy" role="dialog" aria-modal="true" aria-labelledby="modalPolicyTitle">
+  <div class="modal modal-wide">
+    <button class="modal-close" data-close-modal aria-label="Закрыть">
+      <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <h3 id="modalPolicyTitle">Политика обработки персональных данных</h3>
+    <div class="policy-text">
+      <p>Настоящая политика обработки персональных данных составлена в соответствии с требованиями Федерального закона от 27.07.2006 № 152-ФЗ «О персональных данных» и определяет порядок обработки персональных данных и меры по обеспечению их безопасности, предпринимаемые «NORDEN — Команда профессионалов» (далее — Оператор).</p>
+
+      <h4>1. Общие положения</h4>
+      <p>Оператор ставит своей важнейшей целью и условием осуществления своей деятельности соблюдение прав и свобод человека и гражданина при обработке его персональных данных, в том числе защиты прав на неприкосновенность частной жизни, личную и семейную тайну.</p>
+
+      <h4>2. Какие данные мы обрабатываем</h4>
+      <ul>
+        <li>имя, указанное в форме заявки;</li>
+        <li>номер телефона;</li>
+        <li>предпочтительный способ связи;</li>
+        <li>тип помещения и параметры расчёта сметы.</li>
+      </ul>
+
+      <h4>3. Цели обработки</h4>
+      <p>Персональные данные обрабатываются в целях обратной связи с заявителем, согласования времени бесплатного замера, подготовки сметы и заключения договора на выполнение работ.</p>
+
+      <h4>4. Правовые основания</h4>
+      <p>Обработка осуществляется на основании согласия субъекта персональных данных, выраженного путём проставления отметки в соответствующем поле формы на сайте.</p>
+
+      <h4>5. Сроки и способы обработки</h4>
+      <p>Обработка ведётся с использованием средств автоматизации и без них, в течение срока, необходимого для достижения целей обработки. Персональные данные не передаются третьим лицам, за исключением случаев, предусмотренных законодательством РФ.</p>
+
+      <h4>6. Права субъекта персональных данных</h4>
+      <p>Вы вправе запросить информацию об обработке ваших данных, потребовать их уточнения, блокирования или уничтожения, а также отозвать согласие на обработку, направив обращение Оператору.</p>
+
+      <h4>7. Заключительные положения</h4>
+      <p>Оператор вправе вносить изменения в настоящую политику. Актуальная редакция всегда доступна на сайте. Продолжая использование сайта, вы подтверждаете согласие с действующей редакцией политики.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== УВЕДОМЛЕНИЕ ===== -->
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+  <span id="toastText">Спасибо! Заявка сформирована и передана руководителю команды Эмилю.</span>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ========== Шапка ========== */
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 10);
+  }, { passive: true });
+
+  /* ========== Бургер-меню ========== */
+  const burger = document.getElementById('burger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  let menuOpen = false;
+
+  function toggleMenu(open){
+    menuOpen = open;
+    mobileMenu.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  burger.addEventListener('click', () => toggleMenu(!menuOpen));
+  mobileMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => toggleMenu(false));
+  });
+  mobileMenu.querySelectorAll('[data-open-modal]').forEach(btn => {
+    btn.addEventListener('click', () => toggleMenu(false));
+  });
+
+  /* ========== Модальные окна ========== */
+  const modals = {
+    callback: document.getElementById('modalCallback'),
+    policy: document.getElementById('modalPolicy')
+  };
+
+  function openModal(name){
+    const m = modals[name];
+    if(!m) return;
+    closeAllModals();
+    m.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    if(name === 'callback'){
+      resetModalForm();
+    }
+  }
+
+  function closeAllModals(){
+    Object.values(modals).forEach(m => m.classList.remove('open'));
+    document.body.style.overflow = '';
+    if(menuOpen) toggleMenu(false);
+  }
+
+  document.querySelectorAll('[data-open-modal]').forEach(el => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      openModal(el.getAttribute('data-open-modal'));
+    });
+  });
+
+  document.querySelectorAll('[data-close-modal]').forEach(el => {
+    el.addEventListener('click', closeAllModals);
+  });
+
+  Object.values(modals).forEach(m => {
+    m.addEventListener('click', (e) => {
+      if(e.target === m) closeAllModals();
+    });
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if(e.key === 'Escape') closeAllModals();
+  });
+
+  /* ========== Маска телефона ========== */
+  function initPhoneMask(input){
+    if(!input || input.dataset.masked === 'true') return;
+    input.dataset.masked = 'true';
+
+    function formatPhone(value){
+      let digits = value.replace(/\D/g, '');
+      if(digits.startsWith('8')) digits = '7' + digits.slice(1);
+      if(!digits.startsWith('7')) digits = '7' + digits;
+      digits = digits.slice(0, 11);
+
+      let out = '+7';
+      if(digits.length > 1) out += ' (' + digits.slice(1, 4);
+      if(digits.length >= 4) out += ') ' + digits.slice(4, 7);
+      if(digits.length >= 7) out += '-' + digits.slice(7, 9);
+      if(digits.length >= 9) out += '-' + digits.slice(9, 11);
+      return out;
+    }
+
+    input.addEventListener('input', () => {
+      input.value = formatPhone(input.value);
+    });
+    input.addEventListener('focus', () => {
+      if(!input.value) input.value = '+7 (';
+    });
+    input.addEventListener('blur', () => {
+      if(input.value === '+7 (' || input.value === '+7') input.value = '';
+    });
+  }
+
+  document.querySelectorAll('input[type="tel"]').forEach(initPhoneMask);
+
+  /* ========== Чекбоксы и радио ========== */
+  function syncConsentUI(id){
+    const cb = document.getElementById(id);
+    if(!cb) return;
+    const label = cb.closest('.consent');
+    if(label) label.classList.toggle('checked', cb.checked);
+  }
+
+  function updateSubmitState(consentId, buttonId){
+    const cb = document.getElementById(consentId);
+    const btn = document.getElementById(buttonId);
+    if(!cb || !btn) return;
+    btn.disabled = !cb.checked;
+  }
+
+  function bindConsent(consentId, buttonId){
+    const cb = document.getElementById(consentId);
+    if(!cb) return;
+    cb.addEventListener('change', () => {
+      syncConsentUI(consentId);
+      updateSubmitState(consentId, buttonId);
+    });
+  }
+
+  bindConsent('inlineConsent', 'inlineSubmit');
+  bindConsent('modalConsent', 'modalSubmit');
+
+  // Радиокнопки-плашки (способ связи)
+  document.querySelectorAll('.radio-pill input[type="radio"]').forEach(radio => {
+    radio.addEventListener('change', () => {
+      const name = radio.name;
+      document.querySelectorAll(`.radio-pill input[name="${name}"]`).forEach(r => {
+        r.closest('.radio-pill').classList.toggle('checked', r.checked);
+      });
+    });
+  });
+
+  // Радиокнопки-плашки (тип помещения)
+  document.querySelectorAll('.room-pill input[type="radio"]').forEach(radio => {
+    radio.addEventListener('change', () => {
+      const name = radio.name;
+      const scope = radio.closest('.room-grid');
+      if(scope){
+        scope.querySelectorAll(`.room-pill input[name="${name}"]`).forEach(r => {
+          r.closest('.room-pill').classList.toggle('checked', r.checked);
+        });
+      }
+    });
+  });
+
+  /* ========== Валидация и отправка ========== */
+  function isValidPhone(v){
+    const d = v.replace(/\D/g, '');
+    return d.length === 11;
+  }
+
+  function getFormData(formEl){
+    const fd = new FormData(formEl);
+    return {
+      name: (fd.get('name') || '').toString().trim(),
+      phone: (fd.get('phone') || '').toString().trim(),
+      contactMethod: (fd.get('contactMethod') || 'Мессенджер').toString(),
+      roomType: (fd.get('roomType') || 'Санузел под ключ').toString()
+    };
+  }
+
+  function buildWaLink(data){
+    const lines = [];
+    lines.push('Заявка с сайта NORDEN');
+    lines.push('Имя: ' + (data.name || '—'));
+    lines.push('Телефон: ' + (data.phone || '—'));
+    lines.push('Способ связи: ' + (data.contactMethod || '—'));
+    lines.push('Тип помещения: ' + (data.roomType || '—'));
+    if(data.calcSummary) lines.push('Расчёт калькулятора: ' + data.calcSummary);
+    return 'https://wa.me/79124312345?text=' + encodeURIComponent(lines.join('\n'));
+  }
+
+  function renderSummary(containerId, data){
+    const el = document.getElementById(containerId);
+    if(!el) return;
+    el.innerHTML = '';
+    const rows = [
+      ['Имя', data.name || '—'],
+      ['Телефон', data.phone || '—'],
+      ['Способ связи', data.contactMethod || '—'],
+      ['Тип помещения', data.roomType || '—']
+    ];
+    if(data.calcSummary) rows.push(['Расчёт калькулятора', data.calcSummary]);
+    rows.forEach(([k, v]) => {
+      const row = document.createElement('div');
+      row.className = 'row';
+      row.innerHTML = '<span class="k">' + k + '</span><span class="v">' + v + '</span>';
+      el.appendChild(row);
+    });
+  }
+
+  let inlineLastData = null;
+  let modalLastData = null;
+
+  function showFormStatus(formId, statusId, summaryId, waBtnId, data){
+    const form = document.getElementById(formId);
+    const status = document.getElementById(statusId);
+    if(form) form.style.display = 'none';
+    if(status){
+      renderSummary(summaryId, data);
+      const waBtn = document.getElementById(waBtnId);
+      if(waBtn) waBtn.href = buildWaLink(data);
+      status.classList.add('show');
+    }
+  }
+
+  function resetFormView(formId, statusId, summaryId, waBtnId, consentId, submitId, formCardEl){
+    const form = document.getElementById(formId);
+    const status = document.getElementById(statusId);
+    if(form){
+      form.style.display = '';
+      form.reset();
+    }
+    if(status) status.classList.remove('show');
+    const summary = document.getElementById(summaryId);
+    if(summary) summary.innerHTML = '';
+    const wa = document.getElementById(waBtnId);
+    if(wa) wa.href = '#';
+    if(consentId){
+      syncConsentUI(consentId);
+      updateSubmitState(consentId, submitId);
+    }
+    if(form){
+      document.querySelectorAll(`#${form.id} .radio-pill`).forEach(p => {
+        const r = p.querySelector('input[type="radio"]');
+        p.classList.toggle('checked', r && r.checked);
+      });
+      document.querySelectorAll(`#${form.id} .room-pill`).forEach(p => {
+        const r = p.querySelector('input[type="radio"]');
+        p.classList.toggle('checked', r && r.checked);
+      });
+    }
+  }
+
+  function bindForm(formId, nameId, phoneId, consentId, statusId, summaryId, waBtnId, resetBtnId, getExtra){
+    const form = document.getElementById(formId);
+    if(!form) return;
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById(nameId);
+      const phone = document.getElementById(phoneId);
+      const consent = document.getElementById(consentId);
+
+      if(!name || !name.value.trim()){
+        if(name){ name.focus(); name.style.borderColor = '#EF4444'; setTimeout(() => name.style.borderColor = '', 2000); }
+        return;
+      }
+      if(!phone || !isValidPhone(phone.value)){
+        if(phone){ phone.focus(); phone.style.borderColor = '#EF4444'; setTimeout(() => phone.style.borderColor = '', 2000); }
+        return;
+      }
+      if(!consent || !consent.checked) return;
+
+      const data = getFormData(form);
+      if(getExtra){
+        const extra = getExtra();
+        if(extra && extra.calcSummary) data.calcSummary = extra.calcSummary;
+      }
+      if(formId === 'leadFormInline') inlineLastData = data;
+      else modalLastData = data;
+
+      showFormStatus(formId, statusId, summaryId, waBtnId, data);
+      showToast('Спасибо! Заявка сформирована для руководителя команды Эмиля.');
+    });
+
+    const resetBtn = document.getElementById(resetBtnId);
+    if(resetBtn){
+      resetBtn.addEventListener('click', () => {
+        resetFormView(formId, statusId, summaryId, waBtnId, consentId, formId === 'leadFormInline' ? 'inlineSubmit' : 'modalSubmit');
+        if(formId === 'leadFormInline') inlineLastData = null;
+        else modalLastData = null;
+      });
+    }
+  }
+
+  // Для inline-формы — данные берём из формы; для модальной — из формы + возможный calcSummary
+  let pendingCalcSummary = null;
+
+  bindForm('leadFormInline', 'inlineName', 'inlinePhone', 'inlineConsent', 'inlineStatus', 'inlineSummary', 'inlineWaBtn', 'inlineReset', null);
+  bindForm('leadFormModal', 'modalName', 'modalPhone', 'modalConsent', 'modalStatus', 'modalSummary', 'modalWaBtn', 'modalReset', () => {
+    return pendingCalcSummary ? { calcSummary: pendingCalcSummary } : null;
+  });
+
+  function resetModalForm(){
+    resetFormView('leadFormModal', 'modalStatus', 'modalSummary', 'modalWaBtn', 'modalConsent', 'modalSubmit');
+    pendingCalcSummary = null;
+  }
+
+  /* ========== Тост ========== */
+  const toast = document.getElementById('toast');
+  const toastText = document.getElementById('toastText');
+  let toastTimer = null;
+
+  function showToast(message){
+    if(message) toastText.textContent = message;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 6000);
+  }
+
+  /* ========== HERO-этапы ========== */
+  const HERO_STEPS = [
+    {
+      title: 'Замер и смета',
+      checkpoints: [
+        'Выезд мастера в удобное время и замер объекта',
+        'Подробная смета с фиксацией цены до старта работ',
+        'Согласование сроков и этапов оплаты'
+      ]
+    },
+    {
+      title: 'Черновые работы',
+      checkpoints: [
+        'Демонтаж старой отделки и вывоз мусора',
+        'Разводка сантехники, электрики и труб',
+        'Стяжка пола и выравнивание стен'
+      ]
+    },
+    {
+      title: 'Плитка и чистовая',
+      checkpoints: [
+        'Укладка плитки и затирка швов',
+        'Шпаклёвка, покраска, установка сантехники',
+        'Еженедельный фотоотчёт о ходе работ'
+      ]
+    },
+    {
+      title: 'Сдача по акту',
+      checkpoints: [
+        'Финальная приёмка объекта вместе с заказчиком',
+        'Подписание акта и расписки',
+        'Гарантия на работы до 3 лет по договору'
+      ]
+    }
+  ];
+
+  const heroStepsEl = document.getElementById('heroSteps');
+  const heroProgressBar = document.getElementById('heroProgressBar');
+  const heroCheckpointsEl = document.getElementById('heroCheckpoints');
+
+  function renderHeroStep(index){
+    const step = HERO_STEPS[index];
+    if(!step) return;
+    heroProgressBar.style.width = ((index + 1) / HERO_STEPS.length * 100) + '%';
+    heroCheckpointsEl.innerHTML = '';
+    step.checkpoints.forEach(text => {
+      const div = document.createElement('div');
+      div.className = 'hero-checkpoint';
+      div.innerHTML = '<svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg><span>' + text + '</span>';
+      heroCheckpointsEl.appendChild(div);
+    });
+  }
+
+  if(heroStepsEl){
+    heroStepsEl.querySelectorAll('.hero-step').forEach(btn => {
+      btn.addEventListener('click', () => {
+        heroStepsEl.querySelectorAll('.hero-step').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const idx = parseInt(btn.dataset.step, 10) || 0;
+        renderHeroStep(idx);
+      });
+    });
+    renderHeroStep(0);
+  }
+
+  /* ========== Reveal-анимации ========== */
+  const revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
+
+  /* ========== КАЛЬКУЛЯТОР ========== */
+  const calcState = {
+    object: 'combined',
+    housing: 'new',
+    area: 6,
+    format: 'capital',
+    options: []
+  };
+
+  // Диапазоны и базы под тип объекта
+  const OBJECT_CONFIG = {
+    toilet: {
+      label: 'Туалет',
+      minArea: 1.5, maxArea: 6, step: 0.5, defaultArea: 3,
+      basePrice: 30000,
+      minDays: 5, maxDays: 10,
+      areaPricePerM2: null
+    },
+    bathroom: {
+      label: 'Ванная комната',
+      minArea: 3, maxArea: 12, step: 0.5, defaultArea: 6,
+      basePrice: 120000,
+      minDays: 10, maxDays: 18,
+      areaPricePerM2: null
+    },
+    combined: {
+      label: 'Совмещённый санузел',
+      minArea: 4, maxArea: 15, step: 0.5, defaultArea: 6,
+      basePrice: 200000,
+      minDays: 14, maxDays: 25,
+      areaPricePerM2: null
+    },
+    apartment: {
+      label: 'Квартира под ключ',
+      minArea: 25, maxArea: 120, step: 1, defaultArea: 50,
+      basePrice: null,
+      minDays: 30, maxDays: 75,
+      areaPricePerM2: 6000
+    }
+  };
+
+  const FORMAT_LABEL = {
+    cosmetic: 'Косметический',
+    capital: 'Капитальный под ключ',
+    design: 'По дизайн-проекту'
+  };
+
+  const OPTION_PRICE = {
+    pipes:        { fixed: 28000, label: 'Разводка сантехники и труб' },
+    warmfloor:    { perM2: 1500, label: 'Монтаж электрического тёплого пола' },
+    selfleveling: { perM2: 725,  label: 'Устройство наливного пола' },
+    materials:    { fixed: 15000, label: 'Помощь с закупкой и доставкой материалов' }
+  };
+
+  const FORMAT_MULT = { cosmetic: 1, capital: 1.15, design: 1.35 };
+  const HOUSING_MULT = { new: 1, secondary: 1.2 };
+
+  // Текущие отображаемые значения (для анимации)
+  let displayedPrice = 0;
+  let displayedDuration = 0;
+  let rafId = null;
+
+  function calcPrice(){
+    const s = calcState;
+    const cfg = OBJECT_CONFIG[s.object];
+    let price;
+
+    if(cfg.areaPricePerM2){
+      price = cfg.areaPricePerM2 * s.area * FORMAT_MULT[s.format] * HOUSING_MULT[s.housing];
+    } else {
+      const areaFactor = Math.max(0.75, s.area / cfg.defaultArea);
+      price = cfg.basePrice * areaFactor * HOUSING_MULT[s.housing];
+    }
+
+    s.options.forEach(opt => {
+      const p = OPTION_PRICE[opt];
+      if(!p) return;
+      if(p.fixed) price += p.fixed;
+      if(p.perM2) price += p.perM2 * s.area;
+    });
+
+    // Минимальная цена «от»
+    if(cfg.areaPricePerM2){
+      price = Math.max(price, cfg.areaPricePerM2 * s.area * HOUSING_MULT[s.housing]);
+    } else {
+      price = Math.max(price, cfg.basePrice * HOUSING_MULT[s.housing]);
+    }
+
+    price = Math.round(price / 1000) * 1000;
+    return price;
+  }
+
+  function calcDuration(){
+    const s = calcState;
+    const cfg = OBJECT_CONFIG[s.object];
+    let ratio;
+    if(cfg.areaPricePerM2){
+      ratio = (s.area - cfg.minArea) / (cfg.maxArea - cfg.minArea);
+    } else {
+      ratio = (s.area - cfg.minArea) / (cfg.maxArea - cfg.minArea);
+    }
+    ratio = Math.max(0, Math.min(1, ratio));
+    const days = cfg.minDays + (cfg.maxDays - cfg.minDays) * ratio;
+    return Math.max(cfg.minDays, Math.round(days));
+  }
+
+  function formatNumber(n){
+    return Math.round(n).toLocaleString('ru-RU');
+  }
+
+  function animateValues(targetPrice, targetDuration){
+    // Если пользователь предпочитает уменьшение движения — просто ставим значения
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce){
+      displayedPrice = targetPrice;
+      displayedDuration = targetDuration;
+      renderValues();
+      return;
+    }
+    const startPrice = displayedPrice;
+    const startDuration = displayedDuration;
+    const startTime = performance.now();
+    const DURATION = 350;
+
+    if(rafId) cancelAnimationFrame(rafId);
+
+    function tick(now){
+      const t = Math.min(1, (now - startTime) / DURATION);
+      // easeOutCubic
+      const eased = 1 - Math.pow(1 - t, 3);
+      displayedPrice = startPrice + (targetPrice - startPrice) * eased;
+      displayedDuration = startDuration + (targetDuration - startDuration) * eased;
+      renderValues();
+      if(t < 1){
+        rafId = requestAnimationFrame(tick);
+      } else {
+        displayedPrice = targetPrice;
+        displayedDuration = targetDuration;
+        renderValues();
+        rafId = null;
+      }
+    }
+    rafId = requestAnimationFrame(tick);
+  }
+
+  function renderValues(){
+    document.getElementById('resPrice').innerHTML = 'от ' + formatNumber(displayedPrice) + ' <span class="cur">₽</span>';
+    document.getElementById('resDuration').textContent = 'от ' + Math.round(displayedDuration) + ' дней';
+  }
+
+  function renderLabels(){
+    const s = calcState;
+    const cfg = OBJECT_CONFIG[s.object];
+    document.getElementById('resObject').textContent = cfg.label;
+    document.getElementById('resArea').textContent = (s.area % 1 === 0 ? s.area : s.area.toFixed(1)) + ' м²';
+    document.getElementById('resFormat').textContent = FORMAT_LABEL[s.format];
+  }
+
+  function updateCalculator(animate){
+    renderLabels();
+    const targetPrice = calcPrice();
+    const targetDuration = calcDuration();
+    if(animate){
+      animateValues(targetPrice, targetDuration);
+    } else {
+      displayedPrice = targetPrice;
+      displayedDuration = targetDuration;
+      renderValues();
+    }
+  }
+
+  function applyAreaConfig(){
+    const cfg = OBJECT_CONFIG[calcState.object];
+    // Обновляем подсказку
+    const hint = document.getElementById('areaHint');
+    if(hint){
+      const fmt = v => (v % 1 === 0 ? v : v.toFixed(1));
+      hint.textContent = '(от ' + fmt(cfg.minArea) + ' до ' + fmt(cfg.maxArea) + ' м²)';
+    }
+    const range = document.getElementById('areaRange');
+    const input = document.getElementById('areaInput');
+    if(range){
+      range.min = cfg.minArea;
+      range.max = cfg.maxArea;
+      range.step = cfg.step;
+    }
+    if(input){
+      input.min = cfg.minArea;
+      input.max = cfg.maxArea;
+      input.step = cfg.step;
+    }
+    // Если текущая площадь вне диапазона — ставим значение по умолчанию
+    if(calcState.area < cfg.minArea || calcState.area > cfg.maxArea){
+      calcState.area = cfg.defaultArea;
+    }
+    if(range) range.value = calcState.area;
+    if(input) input.value = calcState.area;
+  }
+
+  function bindSeg(containerId, key){
+    const container = document.getElementById(containerId);
+    if(!container) return;
+    container.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        container.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        calcState[key] = btn.dataset.value;
+        if(key === 'object') applyAreaConfig();
+        updateCalculator(true);
+      });
+    });
+  }
+
+  bindSeg('segObject', 'object');
+  bindSeg('segHousing', 'housing');
+  bindSeg('segFormat', 'format');
+
+  const areaRange = document.getElementById('areaRange');
+  const areaInput = document.getElementById('areaInput');
+
+  function setArea(val, animate){
+    const cfg = OBJECT_CONFIG[calcState.object];
+    let n = parseFloat(String(val).replace(',', '.'));
+    if(isNaN(n)) n = cfg.defaultArea;
+    n = Math.max(cfg.minArea, Math.min(cfg.maxArea, n));
+    // Округление до шага
+    n = Math.round(n / cfg.step) * cfg.step;
+    n = Math.max(cfg.minArea, Math.min(cfg.maxArea, n));
+    calcState.area = n;
+    areaRange.value = n;
+    areaInput.value = n;
+    updateCalculator(animate);
+  }
+
+  areaRange.addEventListener('input', () => setArea(areaRange.value, true));
+  areaInput.addEventListener('input', () => {
+    const cfg = OBJECT_CONFIG[calcState.object];
+    let n = parseFloat(String(areaInput.value).replace(',', '.'));
+    if(isNaN(n)) n = cfg.minArea;
+    n = Math.max(cfg.minArea, Math.min(cfg.maxArea, n));
+    calcState.area = n;
+    areaRange.value = n;
+    updateCalculator(true);
+  });
+  areaInput.addEventListener('blur', () => setArea(areaInput.value, true));
+
+  document.querySelectorAll('#optionsList .check-item').forEach(item => {
+    const cb = item.querySelector('input[type="checkbox"]');
+    cb.addEventListener('change', () => {
+      item.classList.toggle('checked', cb.checked);
+      calcState.options = Array.from(document.querySelectorAll('#optionsList input:checked')).map(c => c.value);
+      updateCalculator(true);
+    });
+  });
+
+  function buildCalcSummary(){
+    const s = calcState;
+    const cfg = OBJECT_CONFIG[s.object];
+    const parts = [
+      cfg.label,
+      (s.area % 1 === 0 ? s.area : s.area.toFixed(1)) + ' м²',
+      FORMAT_LABEL[s.format],
+      (s.housing === 'secondary' ? 'вторичка' : 'новостройка')
+    ];
+    if(s.options.length){
+      parts.push('опции: ' + s.options.map(o => (OPTION_PRICE[o] ? OPTION_PRICE[o].label : o)).join(', '));
+    }
+    parts.push('от ' + formatNumber(calcPrice()) + ' ₽');
+    parts.push('срок от ' + calcDuration() + ' дней');
+    return parts.join(' · ');
+  }
+
+  document.getElementById('calcSubmit').addEventListener('click', () => {
+    pendingCalcSummary = buildCalcSummary();
+    openModal('callback');
+
+    // Подставляем тип помещения в модальную форму
+    const roomValue = (function(){
+      switch(calcState.object){
+        case 'bathroom': return 'Ванная комната';
+        case 'toilet': return 'Туалет';
+        case 'combined': return 'Санузел под ключ';
+        case 'apartment': return 'Квартира под ключ';
+        default: return 'Санузел под ключ';
+      }
+    })();
+    const modalGrid = document.getElementById('modalRoomGrid');
+    if(modalGrid){
+      modalGrid.querySelectorAll('.room-pill input[type="radio"]').forEach(r => {
+        const isMatch = r.value === roomValue;
+        r.checked = isMatch;
+        r.closest('.room-pill').classList.toggle('checked', isMatch);
+      });
+    }
+
+    showToast('Расчёт зафиксирован: ' + pendingCalcSummary + '. Мастер свяжется для уточнения деталей.');
+  });
+
+  // Инициализация
+  applyAreaConfig();
+  displayedPrice = calcPrice();
+  displayedDuration = calcDuration();
+  renderLabels();
+  renderValues();
+
+  /* ========== Прайс-лист ========== */
+  const priceTabs = document.getElementById('priceTabs');
+  if(priceTabs){
+    priceTabs.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const tab = btn.dataset.tab;
+        priceTabs.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.price-panel').forEach(p => p.classList.remove('active'));
+        const panel = document.getElementById('panel-' + tab);
+        if(panel) panel.classList.add('active');
+      });
+    });
+  }
+
+  /* ========== Плавная прокрутка ========== */
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', (e) => {
+      const href = link.getAttribute('href');
+      if(href === '#' || href.length < 2) return;
+      const target = document.querySelector(href);
+      if(!target) return;
+      e.preventDefault();
+      const top = target.getBoundingClientRect().top + window.scrollY - 84;
+      window.scrollTo({ top, behavior: 'smooth' });
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
